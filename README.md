@@ -45,6 +45,7 @@
 * [phosphor](https://github.com/phosphor-icons) Phosphor is a flexible icon family for interfaces, diagrams, presentations — whatever, really.
 * [Feather](https://feathericons.com/)  Simply beautiful open-source icons
 * [Icônes](https://icones.js.org/) Icon explorer of almost all popular icon collections
+* [Icon Monks](https://github.com/designmonks-llc/icon-monks) Free MIT SVG icon library with over 6,000 icons in five weights
 
 ## Logos
 
